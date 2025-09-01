@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body
+    style="margin: 0; padding: 0; background-color: floralwhite; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+    <div style="max-width: 550px; margin: auto; background-color: #ffff; border: 1px solid grey; border-radius: 5px;">
+
+        <h3 style="text-align: center; margin-top: 40px;">Hi {{first_name}},</h3>
+        <p style=" text-align: center; font-size:medium;">Your funding application hasn't been updated recently. To
+            avoid delays and <br> ensure
+            timely completion, please resume your progress and confirm the remaining details.</p>
+
+        <div
+            style="border: 1px solid black ; border-radius: 12px; text-align: center; width: 40%; margin: auto; padding: 10px; color: aliceblue; background-color:darkmagenta; font-weight: bolder; ">
+            Resume Applictaion</div> <br>
+        <div
+            style="border: 1px solid black ; border-radius: 12px; text-align: center; width: 30%; margin: auto; padding: 10px; color: aliceblue; background-color: chocolate; font-weight: bolder;">
+            Track Progress</div> <br>
+
+        <table
+            style="border-collapse: collapse; border-radius: 5px; border: 2px dotted grey; margin: auto; width: 90%; height: 20vh;">
+            <tr>
+
+                <th> Name:</th>
+                <td> {{first_name}} {{last_name}}</td>
+            </tr>
+            <tr>
+
+                <th> Email:</th>
+                <td> {{email}}</td>
+            </tr>
+
+        </table>
+        <br>
+        <hr>
+
+        <p style="text-align: center; font-size: x-small;">This notification email has been sent to {{email}}. To
+            unsubscribe, please click <a href="">here</a> or our address is: 1309 E
+            <br> 3rd Ave Suite 202 Durango, CO 81301
+        </p>
+
+    </div>
+
+</body>
+
+</html>
